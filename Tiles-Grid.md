@@ -1,25 +1,23 @@
-The tiles grid act as speed dials to navigate to your favourite sites quickly with a single click.
+The tiles grid act as speed dials to navigate to your favorite sites quickly with a single click.
  This settings section gives you the options to customize the look of the tiles grid by adjusting the
- various colour options available for different elements.
- Features/Customizations available –
- (To access these settings click on the floating button situated at the bottom of the screen. Choose
- settings followed by Tiles Grid in the succeeding dialog box)
+ various color options available for different elements.
+
  ## Widget Background
 This option allows you to change the background of the widget to your preferential
- colour and transparency level.
+ color and transparency level.
 ##  Icon/Folder Tile Background
-This is the colour that will be displayed as the base of tile and will be
+This is the color that will be displayed as the base of tile and will be
  visible from the transparent parts of the icon and folder tiles.
 ##  Icon/Folder Tile Border
-This option allows you to change the colour of the border of the icon/folder
+This option allows you to change the color of the border of the icon/folder
  tile.
-##  Tile Label/Folder Text Colour
+##  Tile Label/Folder Text Color
 This option can be used to change the Display Name of the tile.
-## Tile Label/Folder Background Colour: 
+## Tile Label/Folder Background Color: 
 The tile label acts as a base for the display name and can be given
- a different colour to offer better visibility to the Display Name.
+ a different color to offer better visibility to the Display Name.
 ##  Folder Background in Grid View
-This allows you to change the background colour of the popup that you’ll
+This allows you to change the background color of the popup that you’ll
  receive on expanding a folder.
 
 ***
