@@ -3,8 +3,8 @@ Features/Customizations available – (To access the widget settings click on th
 
 ## Search bar logo
 The logo above the search bar can be changed along with the size and rounding of the desired custom logo. 
-    * The image for the custom logo can be uploaded from your device using upload from file option. 
-    * Or any suitable image that you found on the internet can be used. To do so use the ‘ From Link ’ option and paste the URL of the desired image (this can be found by opening just the image in a new tab and copying the contents of the address bar or copying the Image address from the image context menu. 
+* The image for the custom logo can be uploaded from your device using upload from file option. 
+* Or any suitable image that you found on the internet can be used. To do so use the ‘ From Link ’ option and paste the URL of the desired image (this can be found by opening just the image in a new tab and copying the contents of the address bar or copying the Image address from the image context menu. 
 
 ## Logo rounding
    The curviness of the logo can be increased or decreased by adjusting the slider. The effects can be directly viewed on the demo image of the chosen logo. 
