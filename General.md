@@ -1,0 +1,5 @@
+This section gives you the options to customize the Floating Button and the general looks of the NTP. Features/Customizations available – (To access these settings click on the floating button situated at the bottom of the screen. Choose settings followed by General in the succeeding dialog box) 
+* Background Colour: This option allow you to change the colour of the floating button’s background (Default is black). 
+* Icon Colour: This colour option corresponds to the button’s icon ( ) (Default colour is white). 
+* Meta Theme Colour: This gives you the flexibility to change the NTP’s look to a greater height. With this option you can change the colour of the address bar of the browser and status bar of your phone to match with your NTP’s looks. 
+* Widgets Background Blur Effect: It is an option to toggle the backdrop (translucent) effect on the widget backgrounds.
