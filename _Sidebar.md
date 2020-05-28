@@ -1,4 +1,4 @@
 # Settings
-* [General Settings](https://github.com/d3ward/ntp/wiki/general)
-* [NTP Background](https://github.com/d3ward/ntp/wiki/ntpbg)
-* [Search Bar](https://github.com/d3ward/ntp/wiki/searchbar)
+* [General Settings](https://github.com/d3ward/ntp/wiki/General)
+* [NTP Background](https://github.com/d3ward/ntp/wiki/Background)
+* [Search Bar](https://github.com/d3ward/ntp/wiki/Search-Bar)
