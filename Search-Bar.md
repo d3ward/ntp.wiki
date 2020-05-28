@@ -1,0 +1,2 @@
+The search bar widget offers an advanced alternative to the native address bar with customizable looks to satisfy everyone’s desires. 
+Features/Customizations available – (To access the widget settings click on the floating button situated at the bottom of the screen. Choose settings followed by Search Bar in the succeeding dialog box)
