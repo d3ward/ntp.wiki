@@ -1,6 +1,5 @@
 
 # Code Fixer Tool
-
 This is a nice tool used to help users fix their problems about ntp.<br>
 Sometime bugs are around the corner, and solutions must be found.<br>
 In this box can be pasted only javascript code that need to be executed after<br>
